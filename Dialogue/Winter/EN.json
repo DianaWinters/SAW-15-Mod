@@ -1,6 +1,6 @@
 {
-  "name": "Outcast",
-  "note": "Human speech. Missing keys fall back to the game's lines.",
+  "name": "Winter",
+  "note": "SAW-15 Dialogue. Missing lines use vanilla SAW-01 lines.",
   "character": {
     "seeGravel": [
       "We're here...",
@@ -1852,13 +1852,13 @@
     ],
     "psychology_eat_experimentflesh": [
       "Oh god... what did I just eat?",
-      "Tastes like... someone...",
-      "I feel sick. Sick to my stomach.",
+      "Tastes like... no... my kids...",
+      "I feel sick... what have I done...?",
       "Please don't let that be who I think it was...",
       "I'm going to throw up..."
     ],
     "psychology_eat_dogfood": [
-      "Eating cold out of a can. Just like inside.",
+      "Couldn't have even given me cat food, huh?",
       "Degrading... but I need the calories.",
       "Smells like wet cardboard and ash.",
       "Down to this now, huh..."
@@ -1950,14 +1950,14 @@
       "Agh...! Later. I need the pain to stop first."
     ],
     "seecorpsealien": [
-      "So this is where they send you lot.",
-      "Wow, haven't seen many of you guys around. Not like this, anyway.",
-      "Poor thing... Did they toss you down here too?",
-      "Ears, tail, the whole package... and you still didn't make it. Great sign for me.",
-      "Huh. They really don't care what they throw down here, do they?",
-      "I hope it was quick...",
-      "Never thought I'd see one of you up close. Wish it was under better circumstances.",
-      "They've been doing this to you for a while, haven't they..."
+      "Waste not want not...",
+      "Why haven't I found any of these things alive...?",
+      "Poor thing...",
+      "Well, at least it's more flavorful than those nutrient bars...",
+      "What even is this animal?",
+      "Wonder what killed it...",
+      "Gross... but I shouldn't waste the meat.",
+      "Looks like the predators haven't got to this one yet."
     ],
     "otherstart0": [
       "Let's prove those bastards wrong.",
