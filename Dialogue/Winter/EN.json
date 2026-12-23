@@ -2,6 +2,9 @@
   "name": "Winter",
   "note": "SAW-15 Dialogue. Missing lines use vanilla SAW-01 lines.",
   "character": {
+    "handswitchwarning": [
+      "<color=\"orange\">WARNING\n</color>You have less dexterity in your right hand"
+    ],
     "seeGravel": [
       "We're here...",
       "Okay... Let's do this.",
